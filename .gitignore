@@ -1,0 +1,10 @@
+.venv/
+__pycache__/
+*.pyc
+
+/debug_captures/
+/learning_samples/
+/learned_ocr.json
+
+.DS_Store
+Thumbs.db

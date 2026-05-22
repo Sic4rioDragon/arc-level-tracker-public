@@ -1,0 +1,88 @@
+{
+  "tesseract_path": "C:\\Program Files\\Tesseract-OCR\\tesseract.exe",
+  "ocr_interval_ms": 350,
+  "regions": {
+    "xp_popup": {
+      "left": 5,
+      "top": 323,
+      "width": 244,
+      "height": 452
+    },
+    "returning_to_speranza": {
+      "left": 500,
+      "top": 420,
+      "width": 950,
+      "height": 220
+    },
+    "round_result": {
+      "left": 0,
+      "top": 0,
+      "width": 1850,
+      "height": 760
+    },
+    "round_result_xp": {
+      "left": 1500,
+      "top": 230,
+      "width": 350,
+      "height": 70
+    },
+    "profile_xp": {
+      "left": 1579,
+      "top": 70,
+      "width": 299,
+      "height": 101
+    },
+    "weapon_status": {
+      "left": 1491,
+      "top": 744,
+      "width": 429,
+      "height": 289
+    },
+    "lobby_play": {
+      "left": 1470,
+      "top": 637,
+      "width": 395,
+      "height": 323
+    }
+  },
+  "profile": {
+    "level": 1,
+    "current_xp": 0,
+    "needed_xp": 10000
+  },
+  "accepted_match_sources": [
+    "scavenged",
+    "searched",
+    "looted",
+    "opened",
+    "breached",
+    "explored",
+    "damaged arc",
+    "destroyed arc",
+    "damaged raider",
+    "knocked out raider",
+    "knock out raider",
+    "raider knocked",
+    "raider assist",
+    "assist"
+  ],
+  "accepted_round_sources": [
+    "scavenged",
+    "searched",
+    "looted",
+    "explored",
+    "time on surface",
+    "safer return bonus",
+    "safe return bonus",
+    "return bonus",
+    "damaged arc",
+    "destroyed arc",
+    "damaged raider",
+    "knocked out raider",
+    "knock out raider"
+  ],
+  "debug": {
+    "save_processed_images": true,
+    "save_learning_samples": true
+  }
+}
